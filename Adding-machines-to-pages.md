@@ -42,7 +42,7 @@ Any machine definition must include `id`, `type`, and `config` properties, and b
         type: pcx86
         config: /configs/pcx86/machine/ibm/5150/cga/64kb/machine.json
 
-`id` can be anything you like; machine IDs are not shared across pages *unless* you also use the `resume` property (which is a topic for another day).  `type` must be a recognized machine emulator type; "pcx86" indicates the PCjs IBM PC emulator.  And `config` should be the location of an existing configuration file; it's also possible to list all the configuration properties directly underneath the `config` property and not use an external file at all, and while that can be slightly faster in terms of page load speed, I prefer having reusable machine configurations.
+`id` is user-defined; machine IDs are not shared across pages *unless* you also use the `resume` property (which is a topic for another day).  `type` must be a recognized machine emulator type; "pcx86" indicates the PCjs IBM PC emulator.  And `config` should be the location of an existing configuration file; it's also possible to list all the configuration properties directly underneath the `config` property and not use an external file at all, and while that can be slightly faster in terms of page load speed, I prefer having reusable machine configurations.
 
 Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend and/or override any properties present in the `config` file.
 
