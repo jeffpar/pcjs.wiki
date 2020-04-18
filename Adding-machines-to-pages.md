@@ -11,7 +11,7 @@ The `Central Point PC Tools 1.03` page's Front Matter was originally very simple
     redirect_from: /disks/pcx86/tools/other/pctools/1.03/
     ---
 
-So I inserted the following machine definition.  As the name implies, `machines` can contain more than one machine definition, but for this exercise, the page will contain only one machine, with an id of `ibm5150`:
+So I inserted the following machine definition.  As the name implies, `machines` can contain more than one machine definition, but for this exercise, the page will contain only one machine, with an `id` of "ibm5150":
 
     ---
     layout: page
@@ -51,3 +51,5 @@ The `autoType` property is particularly handy, because it allows you to inject a
 Config files come in two flavors: XML and JSON.  For this exercise, I used a JSON file, but support for JSON files is new for pcjs.org 2.0.  The original pcjs.org 1.0 website was built exclusively with XML files, which I must continue to support, since it would take some time to convert all those XML files.
 
 Compare the [machine.json](/jeffpar/pcjs.org/blob/master/configs/pcx86/machine/ibm/5150/cga/64kb/machine.json) used above to its original counterpart [machine.xml](/jeffpar/pcjs.org/blob/master/configs/pcx86/machine/ibm/5150/cga/64kb/machine.xml) and you'll see what I mean.
+
+Personally, I still prefer the XML format, because it succinctly describes not only how the machine components should be configured but also how (and in what order) they should be laid out on the page -- which is important for all the components that have visual controls.  But the JavaScript world decided to fawn over JSON instead, and XML has become a second-class citizen.  Even Jekyll -- the Ruby-based page generator that GitHub Pages uses -- only allows my page templates to access JSON data files, not XML data files.  Bummer.
