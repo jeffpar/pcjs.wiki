@@ -11,7 +11,7 @@ The `Central Point PC Tools 1.03` page's Front Matter was originally very simple
     redirect_from: /disks/pcx86/tools/other/pctools/1.03/
     ---
 
-So I inserted the following machine definition.  As the name implies, `machines` can contain more than one machine definition, but for this exercise, this page will contain only one machine, with an id of "ibm5150":
+So I inserted the following machine definition.  As the name implies, `machines` can contain more than one machine definition, but for this exercise, the page will contain only one machine, with an id of `ibm5150`:
 
     ---
     layout: page
