@@ -35,13 +35,13 @@ Then, in the body of the page, wherever we want the machine to appear, we insert
 
 And that's it!
 
-Any machine definition must include, at an absolute minimum, the `id`, `type`, and `config` properties, and by convention, we always start the definition (ie, the line with the hyphen) with the `id` property:
+Any machine definition must include `id`, `type`, and `config` properties, and by convention, we always start the definition (ie, the line with the hyphen) with the `id` property:
 
       - id: ibm5150
         type: pcx86
         config: /configs/pcx86/machine/ibm/5150/cga/64kb/machine.json
 
-All the other properties, such as `sizeRAM`, `autoMount`, etc, extend and/or override any properties present in the `config` file.
+Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend and/or override any properties present in the `config` file.
 
 Config files come in two flavors: XML and JSON.  For this exercise, we used a JSON file, but support for JSON files is new for pcjs.org 2.0.  The original pcjs.org 1.0 website was built exclusively with XML files, which we continue to support, since it would take a lot of effort to convert all those XML files.
 
