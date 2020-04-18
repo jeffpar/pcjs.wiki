@@ -4,4 +4,4 @@ Major topics currently include:
 * [Compiling PCjs](/jeffpar/pcjs.org/wiki/Compiling-PCjs)
 * [Adding machines to pages](/jeffpar/pcjs.org/wiki/Adding-machines-to-pages)
 
-with more to come!
+with more to come!  Maybe.  Hopefully.
