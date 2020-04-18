@@ -1,0 +1,16 @@
+Unlike a typical project, where you have to *build* or *configure* or *make* something, PCjs is "ready to run". 
+ That's because both the compiled and uncompiled versions of the PCjs emulation modules are checked into the project, making deployment to a web server easier.
+
+However, in order to build and test PCjs modifications, you'll want to use Google's [Closure Compiler](https://developers.google.com/closure/compiler/), and the easiest way to do that is with [Gulp](https://gulpjs.com/) and the Gulp tasks defined by [gulpfile.js](gulpfile.js).
+
+Assuming you already [Node and NPM](https://nodejs.org/) installed, run:
+
+    npm install
+
+to get all the development dependencies, including Gulp 4.x.
+
+You'll probably also want to install the command-line interface to Gulp.  You can install that locally as well, but it's recommended you install it globally with *-g*; OS X users may also need to preface this command with `sudo`:
+
+    npm install gulp-cli -g
+
+Now you can run `gulp` anywhere within the pcjs.org repository to build updated emulator releases.  If no command-line arguments are specified, `gulp` runs the "default" task defined by the project's [gulpfile.js](/jeffpar/pcjs.org/blob/master/gulpfile.js); that task runs the Closure Compiler when any of the target files (eg, pcx86.js in the [releases](/jeffpar/pcjs.org/blob/master/machines/pcx86/releases/) directory) are out-of date.
