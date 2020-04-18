@@ -35,7 +35,7 @@ Then, in the body of the page, wherever we want the machine to appear, we insert
 
 And that's it!
 
-Any machine definition must include, at an absolute minimum, at least `id`, `type`, and `config` properties, and by convention, we always start the definition (ie, the line with the hyphen) with the `id` property:
+Any machine definition must include, at an absolute minimum, the `id`, `type`, and `config` properties, and by convention, we always start the definition (ie, the line with the hyphen) with the `id` property:
 
       - id: ibm5150
         type: pcx86
