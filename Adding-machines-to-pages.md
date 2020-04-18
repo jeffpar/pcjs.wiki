@@ -1,4 +1,4 @@
-For this exercise, let's use the page for [Central Point PC Tools 1.03](/software/pcx86/util/other/pctools/1.03/), which initially contained only a directory listing of the the diskette.
+For this exercise, let's use the page for [Central Point PC Tools 1.03](/jeffpar/pcjs.org/blob/master/software/pcx86/util/other/pctools/1.03/index.md), which initially contained only a directory listing of the the diskette.
 
 First, a bit of background: every page on the pcjs.org website is a Markdown file, usually named index.md, which contains some data at the top of the file called "Front Matter" that tells Jekyll -- the HTML page generator used by GitHub Pages -- some basic things about the page, like its title (`title`) and location (`permalink`) on the website.
 
@@ -45,4 +45,4 @@ All the other properties, such as `sizeRAM`, `autoMount`, etc, extend and/or ove
 
 Config files come in two flavors: XML and JSON.  For this exercise, we used a JSON file, but support for JSON files is new for pcjs.org 2.0.  The original pcjs.org 1.0 website was built exclusively with XML files, which we continue to support, since it would take a lot of effort to convert all those XML files.
 
-Compare the [machine.json](/configs/pcx86/machine/ibm/5150/cga/64kb/machine.json) we used above to its original counterpart [machine.xml](/configs/pcx86/machine/ibm/5150/cga/64kb/machine.xml) and you'll see what I mean.
+Compare the [machine.json](/jeffpar/pcjs.org/blob/master/configs/pcx86/machine/ibm/5150/cga/64kb/machine.json) we used above to its original counterpart [machine.xml](/jeffpar/pcjs.org/blob/master/configs/pcx86/machine/ibm/5150/cga/64kb/machine.xml) and you'll see what I mean.
