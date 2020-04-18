@@ -1,7 +1,7 @@
 Unlike a typical project, where you have to *build* or *configure* or *make* something, PCjs is "ready to run". 
  That's because both the compiled and uncompiled versions of the PCjs emulation modules are checked into the project, making deployment to a web server easier.
 
-However, in order to build and test PCjs modifications, you'll want to use Google's [Closure Compiler](https://developers.google.com/closure/compiler/), and the easiest way to do that is with [Gulp](https://gulpjs.com/) and the Gulp tasks defined by [gulpfile.js](gulpfile.js).
+However, in order to build and test PCjs modifications locally, you'll want to use Google's [Closure Compiler](https://developers.google.com/closure/compiler/), and the easiest way to do that is with [Gulp](https://gulpjs.com/) and the Gulp tasks defined by [gulpfile.js](gulpfile.js).
 
 Assuming you already [Node and NPM](https://nodejs.org/) installed, run:
 
