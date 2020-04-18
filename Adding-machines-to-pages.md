@@ -44,7 +44,7 @@ Any machine definition must include `id`, `type`, and `config` properties, and b
 
 `id` is user-defined; machine IDs are not shared across pages *unless* you also use the `resume` property (which is a topic for another day).  `type` must be a recognized machine emulator type; "pcx86" indicates the PCjs IBM PC emulator.  And `config` should be the location of an existing configuration file; it's also possible to list all the configuration properties directly underneath the `config` property and not use an external file at all, and while that can be slightly faster in terms of page load speed, I prefer having reusable machine configurations.
 
-Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend and/or override any properties present in the `config` file.
+Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend (or override, in case of a conflict) any properties present in the `config` file.
 
 The `autoType` property is particularly handy, because it allows you to inject an initial set of keystrokes into the machine, to help kickstart a demonstration of the software, and it includes several enhancements, like the ability to inject the current date (`$date`) and time (`$time`).  Alas, until I have time to do a more thorough write-up on `autoType`, not to mention many other handy features, see this [PCjs blog post](https://www.pcjs.org/blog/2018/03/22/) for more details.
 
