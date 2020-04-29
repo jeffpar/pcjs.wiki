@@ -1,4 +1,4 @@
-For this exercise, let's use the page for [Central Point PC Tools 1.03](/jeffpar/pcjs.org/blob/master/software/pcx86/util/other/pctools/1.03/index.md), which initially contained only a directory listing of the the diskette.
+For this exercise, let's use the page for [Central Point PC Tools 1.03](/jeffpar/pcjs.org/blob/master/software/pcx86/util/other/pctools/1.03/index.md), which initially contained only a directory listing of the diskette.
 
 First, a bit of background: every page on the pcjs.org website is a Markdown file, usually named index.md, which contains some data at the top of the file called "Front Matter" that tells Jekyll -- the HTML page generator used by GitHub Pages -- some basic things about the page, like its title (`title`) and location (`permalink`) on the website.
 
