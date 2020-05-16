@@ -6,7 +6,7 @@ Major Wiki topics currently include:
 
 Topics covered in the repository itself include:
 
-* [Managing PCjs Disk Images](https://github.com/jeffpar/pcjs.org/tree/master/tools/disk)
+* [PCjs Disk Images](https://github.com/jeffpar/pcjs.org/tree/master/tools/disk)
 
 with more to come.
 
