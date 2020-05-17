@@ -21,4 +21,4 @@ to override the port number (e.g., `--port 80` if you simply want to use `http:/
 
 Last but not least, run `bundle update` periodically to keep Jekyll up-to-date.
 
-NOTE: The [old PCjs repository](https://github.com/jeffpar/pcjs) also included a [Node](https://nodejs.org/)-based web server.  That feature (along with that entire repository) is no longer maintained, but it was nice option for Node users, it still works with the older repository, and perhaps someday we'll revisit creating a similar Node-based web server for the current repository.
+NOTE: The [old PCjs repository](https://github.com/jeffpar/pcjs) also included a [Node](https://nodejs.org/)-based [web server](https://github.com/jeffpar/pcjs/blob/master/server.js).  That feature (along with that entire repository) is no longer maintained, but it was nice option for Node users, it still works with the older repository, and perhaps someday we'll revisit creating a similar Node-based web server for the current repository.
