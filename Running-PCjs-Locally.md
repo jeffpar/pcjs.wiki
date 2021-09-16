@@ -1,0 +1,88 @@
+PCjs is always ready to run at [pcjs.org](https://www.pcjs.org), thanks to [GitHub](https://github.com/), since we updated the project to use [GitHub Pages](https://pages.github.com).
+
+However, if you want to run PCjs locally, on your own computer, it's still fairly easy.  Here's a summary of the
+[basic steps](https://help.github.com/en/github/working-with-github-pages/testing-your-github-pages-site-locally-with-jekyll) to install Jekyll -- the HTML page generator used by GitHub pages -- locally and run your own PCjs web server:
+
+ 1. Clone this repository onto your computer
+ 2. Install Ruby (on OS X, it should already be installed)
+ 3. Install Bundler (on OS X, run `sudo gem install bundler`)
+ 4. In the root of this repository, run `bundle install`
+ 5. Run `bundle exec jekyll serve` to start the web server
+
+Now open a web browser and go to `http://localhost:4000/`.  You're done!
+
+Some useful server options include:
+
+	bundle exec jekyll serve --host=0.0.0.0 --port #
+
+The *--host=0.0.0.0* option makes it possible to access the web server from other devices on your local network;
+for example, you may want to run PCjs on your iPhone, iPad, or other wireless device.  And --port allows you
+to override the port number (e.g., `--port 80` if you simply want to use `http://localhost/`).
+
+Last but not least, run `bundle update` periodically to keep Jekyll up-to-date.
+
+NOTE: The [old PCjs repository](https://github.com/jeffpar/pcjs.v1) also included a [Node](https://nodejs.org/)-based [web server](https://github.com/jeffpar/pcjs.v1/blob/master/server.js).  That feature (along with that entire repository) is no longer maintained, but it was nice option for Node users, it still works with the older repository, and perhaps someday we'll revisit creating a similar Node-based web server for the current repository.
+
+## Accessing Disk Images Locally
+
+From the root of your PCjs repo, use the following Bash script to set up your local web server properly:
+
+    pushd ..
+    git clone https://github.com/jeffpar/pcjs-diskettes.git
+    git clone https://github.com/jeffpar/pcjs-gamedisks.git
+    git clone https://github.com/jeffpar/pcjs-pcsig8a-disks.git
+    git clone https://github.com/jeffpar/pcjs-pcsig8b-disks.git
+    mkdir pcjs-discs; cd pcjs-discs
+    git clone https://github.com/jeffpar/pcjs-cds001.git cds001
+    git clone https://github.com/jeffpar/pcjs-cds002.git cds002
+    git clone https://github.com/jeffpar/pcjs-cds005.git cds005
+    popd
+    ln -s ../pcjs-diskettes diskettes
+    ln -s ../pcjs-gamedisks gamedisks
+    ln -s ../pcjs-pcsig8a-disks pcsig8a-disks
+    ln -s ../pcjs-pcsig8b-disks pcsig8b-disks
+    ln -s ../pcjs-discs discs
+
+When PCjs is running from `localhost`, it will look for disk images in the local directories listed above; eg:
+
+    /diskettes/
+    /gamedisks/
+    ...
+
+Otherwise, it will look for them in the appropriate online repository; eg:
+
+    https://diskettes.pcjs.org/
+    https://gamedisks.pcjs.org/
+    ...
+
+## Generating CD-ROM disc images for PCjs
+
+CD-ROM images must be split into 32Kb chunks and named `xNNNNN`, where NNNNN is the chunk index.
+
+The macOS version of `split` doesn't support the `-d` option to generate filenames with numeric suffixes,
+so install the GNU version (`gsplit`) using `brew`:
+
+    brew install coreutils
+
+Then use `gsplit` like so:
+
+    gsplit -d -a 5 -b 32768 MISC-CD046-The_Way_Things_Work-1994.iso
+
+The chunks must be added to a repository, and then XML files updated; eg:
+
+    /configs/pcx86/hdc/cdrom/library-atapi.xml
+    /configs/pcx86/hdc/47mb/unformatted-at5.xml
+
+`library-atapi.xml` currently contains:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<hdc id="cdrom" type="ATAPI" drives='[{name:"CD",type:0,path:"/discs/cds005/microsoft/reference/Bookshelf-Windows-1991/cdrom"}]'>
+	<control type="list" binding="listDisks" style="display:none">
+		<disk path="/discs/cds001/microsoft/games/Pandoras-Box/cdrom">Pandora's Box (1999)</disk>
+		<disk path="/discs/cds002/microsoft/tools/MSPL10/cdrom">Programmer's Library 1.0 (1988)</disk>
+		<disk path="/discs/cds002/others/misc/DKMMTWTW/cdrom">The Way Things Work (1994)</disk>
+		<disk path="/discs/cds005/microsoft/reference/Bookshelf-Windows-1991/cdrom">Bookshelf for Windows (1991)</disk>
+	</control>
+</hdc>
+```
