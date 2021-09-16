@@ -49,7 +49,7 @@ When PCjs is running from `localhost`, it will look for disk images in the local
     /gamedisks/
     ...
 
-Otherwise, it will look for them in the appropriate online repository; eg:
+Otherwise, it will map those paths to the appropriate online repository; eg:
 
     https://diskettes.pcjs.org/
     https://gamedisks.pcjs.org/
@@ -86,3 +86,5 @@ The chunks must be added to a repository, and then XML files updated; eg:
 	</control>
 </hdc>
 ```
+
+PCjs will automatically map paths such as `/discs/cds001/` to the appropriate repository (eg, `https://cds001.pcjs.org/`).
