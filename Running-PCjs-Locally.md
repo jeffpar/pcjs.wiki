@@ -43,11 +43,11 @@ From the root of your PCjs repo, use the following Bash script to set up your lo
     ln -s ../pcjs-pcsig8b-disks pcsig8b-disks
     ln -s ../pcjs-discs discs
 
-If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml), eg:
+If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
 
-    bundle exec jekyll serve --config _config.yml,_developer.yml
+    bundle exec jekyll serve --host 0.0.0.0 --port 4000 --config _config.yml,_developer.yml
 
-then PCjs should look for disk images in the local directories listed above; eg:
+then all the pages at `localhost:4000` should look for disk images in the local directories listed above; eg:
 
     /diskettes/
     /gamedisks/
