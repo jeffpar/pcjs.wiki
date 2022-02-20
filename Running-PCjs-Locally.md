@@ -13,7 +13,7 @@ Now open a web browser and go to `http://localhost:4000/`.  You're done!
 
 Some useful server options include:
 
-	bundle exec jekyll serve --host=0.0.0.0 --port #
+    bundle exec jekyll serve --host=0.0.0.0 --port #
 
 The *--host=0.0.0.0* option makes it possible to access the web server from other devices on your local network;
 for example, you may want to run PCjs on your iPhone, iPad, or other wireless device.  And --port allows you
@@ -43,7 +43,11 @@ From the root of your PCjs repo, use the following Bash script to set up your lo
     ln -s ../pcjs-pcsig8b-disks pcsig8b-disks
     ln -s ../pcjs-discs discs
 
-When PCjs is running from `localhost`, it will look for disk images in the local directories listed above; eg:
+If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml), eg:
+
+    bundle exec jekyll serve --config _config.yml,_developer.yml
+
+then PCjs should look for disk images in the local directories listed above; eg:
 
     /diskettes/
     /gamedisks/
