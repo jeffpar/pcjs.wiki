@@ -48,8 +48,10 @@ Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend (or ove
 
 The `autoType` property is particularly handy, because it allows you to inject an initial set of keystrokes into the machine, to help kickstart a demonstration of the software, and it includes several enhancements, like the ability to inject the current date (`$date`) and time (`$time`).  Alas, until I have time to do a more thorough write-up on `autoType`, not to mention many other handy features, see this [PCjs blog post](https://www.pcjs.org/blog/2018/03/22/) for more details.
 
-Config files come in two flavors: XML and JSON.  For this exercise, I used a JSON file, but support for JSON files is new for pcjs.org 2.0.  The original pcjs.org 1.0 website was built exclusively with XML files, which I must continue to support, since it would take some time to convert all those XML files.
+Config files come in two flavors: XML and JSON.  For this exercise, I used a JSON file, which is new for PCjs.org 2.0.  The original PCjs.org 1.0 website was built exclusively with XML files, which are still used and and still supported.
 
-Compare the [machine.json](/jeffpar/pcjs.org/blob/master/configs/pcx86/machine/ibm/5150/cga/64kb/machine.json) used above to its original counterpart [machine.xml](/jeffpar/pcjs.org/blob/master/configs/pcx86/machine/ibm/5150/cga/64kb/machine.xml) and you'll see what I mean.
+Personally, I prefer the XML format, because it compactly describes not only how the machine components should be configured but also how (and in what order) they should be laid out on the page, which is required for components with visual elements.
 
-Personally, I still prefer the XML format, because it succinctly describes not only how the machine components should be configured but also how (and in what order) they should be laid out on the page -- which is important for components with visual elements.  But the JavaScript world decided to fawn over JSON instead, and XML has become a second-class citizen.  Even Jekyll -- the Ruby-based page generator that GitHub Pages uses -- only allows my page templates to access JSON data files, not XML data files.  Bummer.
+Compare the [machine.json](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.json) used above to its original counterpart [machine.xml](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.xml) and you'll see what I mean.
+
+However, both Jekyll and Javascript support JSON better than XML, so over time, the XML file format may become deprecated.  We'll see.
