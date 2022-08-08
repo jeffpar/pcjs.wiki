@@ -46,12 +46,8 @@ Any machine definition must include `id`, `type`, and `config` properties, and b
 
 Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend (or override, in case of a conflict) any properties present in the `config` file.
 
-The `autoType` property is particularly handy, because it allows you to inject an initial set of keystrokes into the machine, to help kickstart a demonstration of the software, and it includes several enhancements, like the ability to inject the current date (`$date`) and time (`$time`).  Alas, until I have time to do a more thorough write-up on `autoType`, not to mention many other handy features, see this [PCjs blog post](https://www.pcjs.org/blog/2018/03/22/) for more details.
+The `autoType` property is particularly handy, because it allows you to inject an initial set of keystrokes into the machine, to help kickstart a demonstration of the software, and it includes several enhancements, like the ability to inject the current date (`$date`) and time (`$time`).  Until I have time to do a more thorough write-up on `autoType`, not to mention many other handy features, see this [PCjs blog post](https://www.pcjs.org/blog/2018/03/22/) for more details.
 
 Config files come in two flavors: XML and JSON.  For this exercise, I used a JSON file, which is new for PCjs.org 2.0.  The original PCjs.org 1.0 website was built exclusively with XML files, which are still used and and still supported.
 
-Personally, I prefer the XML format, because it compactly describes not only how the machine components should be configured but also how (and in what order) they should be laid out on the page, which is required for components with visual elements.
-
-Compare the [machine.json](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.json) used above to its original counterpart [machine.xml](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.xml) and you'll see what I mean.
-
-However, both Jekyll and Javascript support JSON better than XML, so over time, the XML file format may become deprecated.  We'll see.
+Personally, I prefer the XML format, because it compactly describes not only how the machine components should be configured but also how (and in what order) they should be laid out on the page, which is required for components with visual elements.  Compare the [machine.json](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.json) used above to its original [machine.xml](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.xml) counterpart.  XML files are transformed into HTML by XSL files on the server, whereas JSON configuration files require separate HTML template files.
