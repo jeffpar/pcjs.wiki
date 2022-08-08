@@ -50,4 +50,6 @@ The `autoType` property is particularly handy, because it allows you to inject a
 
 Config files come in two flavors: XML and JSON.  For this exercise, I used a JSON file, which is new for PCjs.org 2.0.  The original PCjs.org 1.0 website was built exclusively with XML files, which are still used and and still supported.
 
-Personally, I prefer the XML format, because it compactly describes not only how the machine components should be configured but also how (and in what order) they should be laid out on the page, which is required for components with visual elements.  Compare the [machine.json](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.json) used above to its original [machine.xml](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.xml) counterpart.  XML files are transformed into HTML by XSL files on the server, whereas JSON configuration files require separate HTML template files.
+Personally, I prefer the XML format, because it describes not only how the machine components should be configured but also how (and in what order) any visual elements should be laid out on the page.  Compare the [machine.json](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.json) used above to its original [machine.xml](/jeffpar/pcjs.org/blob/master/machines/pcx86/ibm/5150/cga/64kb/machine.xml) counterpart.
+
+XML files are transformed into HTML by a common set of XSL files, whereas JSON configuration files require separate HTML template files for every machine type.
