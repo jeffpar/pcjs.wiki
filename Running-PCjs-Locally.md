@@ -1,7 +1,7 @@
 PCjs is always ready to run at [pcjs.org](https://www.pcjs.org), thanks to [GitHub](https://github.com/), since we updated the project to use [GitHub Pages](https://pages.github.com).
 
 However, if you want to run PCjs locally, on your own computer, it's still fairly easy.  Here's a summary of the
-[basic steps](https://help.github.com/en/github/working-with-github-pages/testing-your-github-pages-site-locally-with-jekyll) to install Jekyll -- the HTML page generator used by GitHub pages -- locally and run your own PCjs web server:
+[basic steps](https://help.github.com/en/github/working-with-github-pages/testing-your-github-pages-site-locally-with-jekyll) to install Jekyll -- the HTML page generator used by GitHub Pages -- locally and run your own PCjs web server:
 
  1. Clone this repository onto your computer
  2. Install Ruby (on OS X, it should already be installed)
