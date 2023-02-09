@@ -30,6 +30,7 @@ From the root of your PCjs repo, use the following Bash script to set up your lo
     pushd ..
     git clone https://github.com/jeffpar/pcjs-diskettes.git
     git clone https://github.com/jeffpar/pcjs-gamedisks.git
+    git clone https://github.com/jeffpar/pcjs-miscdisks.git
     git clone https://github.com/jeffpar/pcjs-pcsig8a-disks.git
     git clone https://github.com/jeffpar/pcjs-pcsig8b-disks.git
     mkdir pcjs-discs; cd pcjs-discs
@@ -39,6 +40,7 @@ From the root of your PCjs repo, use the following Bash script to set up your lo
     popd
     ln -s ../pcjs-diskettes diskettes
     ln -s ../pcjs-gamedisks gamedisks
+    ln -s ../pcjs-miscdisks miscdisks
     ln -s ../pcjs-pcsig8a-disks pcsig8a-disks
     ln -s ../pcjs-pcsig8b-disks pcsig8b-disks
     ln -s ../pcjs-discs discs
@@ -51,12 +53,14 @@ then all the pages at `localhost:4000` should look for disk images in the local 
 
     /diskettes/
     /gamedisks/
+    /miscdisks/
     ...
 
 Otherwise, it will map those paths to the appropriate online repository; eg:
 
     https://diskettes.pcjs.org/
     https://gamedisks.pcjs.org/
+    https://miscdisks.pcjs.org/
     ...
 
 ## Generating CD-ROM disc images for PCjs
