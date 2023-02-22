@@ -46,7 +46,7 @@ Any machine definition must include `id`, `type`, and `config` properties, and b
 
 Any other properties, such as `sizeRAM`, `autoMount`, etc, simply extend (or override, in case of a conflict) any properties present in the `config` file.
 
-The `autoType` property is particularly handy, because it allows you to inject an initial set of keystrokes into the machine, to help kickstart a demonstration of the software, and it includes several enhancements, like the ability to inject the current date (`$date`) and time (`$time`).  Until I have time to do a more thorough write-up on `autoType`, not to mention many other handy features, see this [PCjs blog post](https://www.pcjs.org/blog/2018/03/22/) for more details.
+The `autoType` property is particularly handy, because it allows you to inject an initial set of keystrokes into the machine, to help kickstart a demonstration of the software, and it includes several enhancements, like the ability to inject the current date (`$date`) and time (`$time`).  Until I have time to do a more thorough write-up on `autoType`, not to mention many other handy features, see this PCjs [blog post](https://www.pcjs.org/blog/2018/03/22/) for more details.
 
 Config files come in two flavors: XML and JSON.  For this exercise, I used a JSON file, which is new for PCjs.org 2.0.  The original PCjs.org 1.0 website was built exclusively with XML files, which are still used and and still supported.
 
