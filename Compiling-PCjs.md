@@ -14,3 +14,5 @@ You'll probably also want to install the command-line interface to Gulp.  You ca
     npm install gulp-cli -g
 
 Now you can run `gulp` anywhere within the pcjs.org repository to build updated emulator releases.  If no command-line arguments are specified, `gulp` invokes the [gulpfile.js](/jeffpar/pcjs.org/blob/master/gulpfile.js) "default" task, which runs the Closure Compiler to rebuild any of the target files (eg, pcx86.js in the [releases](/jeffpar/pcjs.org/blob/master/machines/pcx86/releases/) directory) that are out-of date.
+
+Since I use Visual Studio Code, I've also included my VSCode [tasks.json](/jeffpar/pcjs.org/blob/master/.vscode/tasks.json), so if you allow VSCode to automatically start the `gulp watch` task, then the Closure Compiler will be automatically launched whenever any of the JavaScript files belonging to a particular machine have been changed.
