@@ -31,19 +31,18 @@ From the root of your PCjs repo, use the following Bash script to set up your lo
     git clone https://github.com/jeffpar/pcjs-diskettes.git
     git clone https://github.com/jeffpar/pcjs-gamedisks.git
     git clone https://github.com/jeffpar/pcjs-miscdisks.git
-    git clone https://github.com/jeffpar/pcjs-pcsig8a-disks.git
-    git clone https://github.com/jeffpar/pcjs-pcsig8b-disks.git
-    mkdir pcjs-discs; cd pcjs-discs
+    git clone https://github.com/jeffpar/pcjs-pcsig0.git
+    mkdir pcjs-cdroms; cd pcjs-cdroms
     git clone https://github.com/jeffpar/pcjs-cds001.git cds001
     git clone https://github.com/jeffpar/pcjs-cds002.git cds002
     git clone https://github.com/jeffpar/pcjs-cds005.git cds005
     popd
-    ln -s ../pcjs-diskettes diskettes
-    ln -s ../pcjs-gamedisks gamedisks
-    ln -s ../pcjs-miscdisks miscdisks
-    ln -s ../pcjs-pcsig8a-disks pcsig8a-disks
-    ln -s ../pcjs-pcsig8b-disks pcsig8b-disks
-    ln -s ../pcjs-discs discs
+    mkdir disks; cd disks
+    ln -s ../../pcjs-diskettes diskettes
+    ln -s ../../pcjs-gamedisks gamedisks
+    ln -s ../../pcjs-miscdisks miscdisks
+    ln -s ../../pcjs-pcsig0 pcsig0
+    ln -s ../../pcjs-cdroms cdroms
 
 If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
 
@@ -51,9 +50,9 @@ If you start the Jekyll web server with the addition of [_developer.yml](https:/
 
 then all the pages at `localhost:4000` should look for disk images in the local directories listed above; eg:
 
-    /diskettes/
-    /gamedisks/
-    /miscdisks/
+    /disks/diskettes/
+    /disks/gamedisks/
+    /disks/miscdisks/
     ...
 
 Otherwise, it will map those paths to the appropriate online repository; eg:
@@ -85,14 +84,14 @@ The chunks must be added to a repository, and then XML files updated; eg:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<hdc id="cdrom" type="ATAPI" drives='[{name:"CD",type:0,path:"/discs/cds005/microsoft/reference/Bookshelf-Windows-1991/cdrom"}]'>
+<hdc id="cdrom" type="ATAPI" drives='[{name:"CD",type:0,path:"/disks/cdroms/cds005/microsoft/reference/Bookshelf-Windows-1991/cdrom"}]'>
 	<control type="list" binding="listDisks" style="display:none">
-		<disk path="/discs/cds001/microsoft/games/Pandoras-Box/cdrom">Pandora's Box (1999)</disk>
-		<disk path="/discs/cds002/microsoft/tools/MSPL10/cdrom">Programmer's Library 1.0 (1988)</disk>
-		<disk path="/discs/cds002/others/misc/DKMMTWTW/cdrom">The Way Things Work (1994)</disk>
-		<disk path="/discs/cds005/microsoft/reference/Bookshelf-Windows-1991/cdrom">Bookshelf for Windows (1991)</disk>
+		<disk path="/disks/cdroms/cds001/microsoft/games/Pandoras-Box/cdrom">Pandora's Box (1999)</disk>
+		<disk path="/disks/cdroms/cds002/microsoft/tools/MSPL10/cdrom">Programmer's Library 1.0 (1988)</disk>
+		<disk path="/disks/cdroms/cds002/others/misc/DKMMTWTW/cdrom">The Way Things Work (1994)</disk>
+		<disk path="/disks/cdroms/cds005/microsoft/reference/Bookshelf-Windows-1991/cdrom">Bookshelf for Windows (1991)</disk>
 	</control>
 </hdc>
 ```
 
-PCjs will automatically map paths such as `/discs/cds001/` to the appropriate repository (eg, `https://cds001.pcjs.org/`).
+PCjs will automatically map paths such as `/disks/cdroms/cds001/` to the appropriate repository (eg, `https://cds001.pcjs.org/`).
