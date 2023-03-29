@@ -25,24 +25,24 @@ NOTE: The [old PCjs repository](https://github.com/jeffpar/pcjs.v1) also include
 
 ## Accessing Disk Images Locally
 
-From the root of your PCjs repo, use the following Bash script to set up your local web server properly:
+On a Unix-based system (eg, macOS), run the following commands from the root of your PCjs repo to set up your local web server properly:
 
     pushd ..
-    git clone https://github.com/jeffpar/pcjs-diskettes.git
-    git clone https://github.com/jeffpar/pcjs-gamedisks.git
-    git clone https://github.com/jeffpar/pcjs-miscdisks.git
-    git clone https://github.com/jeffpar/pcjs-pcsig0.git
     mkdir pcjs-cdroms; cd pcjs-cdroms
     git clone https://github.com/jeffpar/pcjs-cds001.git cds001
     git clone https://github.com/jeffpar/pcjs-cds002.git cds002
     git clone https://github.com/jeffpar/pcjs-cds005.git cds005
+    git clone https://github.com/jeffpar/pcjs-diskettes.git
+    git clone https://github.com/jeffpar/pcjs-gamedisks.git
+    git clone https://github.com/jeffpar/pcjs-miscdisks.git
+    git clone https://github.com/jeffpar/pcjs-pcsig0.git
     popd
     mkdir disks; cd disks
+    ln -s ../../pcjs-cdroms cdroms
     ln -s ../../pcjs-diskettes diskettes
     ln -s ../../pcjs-gamedisks gamedisks
     ln -s ../../pcjs-miscdisks miscdisks
     ln -s ../../pcjs-pcsig0 pcsig0
-    ln -s ../../pcjs-cdroms cdroms
 
 If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
 
@@ -50,6 +50,7 @@ If you start the Jekyll web server with the addition of [_developer.yml](https:/
 
 then all the pages at `localhost:4000` should look for disk images in the local directories listed above; eg:
 
+    /disks/cdroms/
     /disks/diskettes/
     /disks/gamedisks/
     /disks/miscdisks/
