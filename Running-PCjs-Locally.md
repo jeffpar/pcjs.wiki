@@ -31,7 +31,7 @@ On a Unix-based system (eg, macOS), run the following commands from the root of 
     git clone https://github.com/jeffpar/pcjs-diskettes.git
     git clone https://github.com/jeffpar/pcjs-gamedisks.git
     git clone https://github.com/jeffpar/pcjs-miscdisks.git
-    git clone https://github.com/jeffpar/pcjs-pcsig0.git
+    git clone https://github.com/jeffpar/pcjs-pcsigdisks.git
     mkdir pcjs-cdroms
     cd pcjs-cdroms
     git clone https://github.com/jeffpar/pcjs-cds001.git cds001
@@ -44,7 +44,7 @@ On a Unix-based system (eg, macOS), run the following commands from the root of 
     ln -s ../../pcjs-diskettes diskettes
     ln -s ../../pcjs-gamedisks gamedisks
     ln -s ../../pcjs-miscdisks miscdisks
-    ln -s ../../pcjs-pcsig0 pcsig0
+    ln -s ../../pcjs-pcsigdisks pcsigdisks
 
 If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
 
