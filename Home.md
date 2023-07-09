@@ -1,8 +1,8 @@
 Major Wiki topics currently include:
 
-* [Using a Local Web Server](/jeffpar/pcjs.org/wiki/Running-PCjs-locally)
-* [Compiling PCjs source code](/jeffpar/pcjs.org/wiki/Compiling-PCjs)
-* [Adding machines to web pages](/jeffpar/pcjs.org/wiki/Adding-machines-to-pages)
+* [Using a Local Web Server](/jeffpar/pcjs.org/wiki/Using-a-Local-Web-Server)
+* [Compiling PCjs source code](/jeffpar/pcjs.org/wiki/Compiling-PCjs-Source-Code)
+* [Adding machines to web pages](/jeffpar/pcjs.org/wiki/Adding-Machines-to-Web-Pages)
 
 Topics covered in the repository itself include:
 
