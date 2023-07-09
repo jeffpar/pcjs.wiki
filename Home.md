@@ -1,13 +1,14 @@
 Major Wiki topics currently include:
 
-* [Running PCjs locally](/jeffpar/pcjs.org/wiki/Running-PCjs-locally)
-* [Compiling PCjs](/jeffpar/pcjs.org/wiki/Compiling-PCjs)
-* [Adding machines to pages](/jeffpar/pcjs.org/wiki/Adding-machines-to-pages)
+* [Using a local web server](/jeffpar/pcjs.org/wiki/Running-PCjs-locally)
+* [Compiling PCjs source code](/jeffpar/pcjs.org/wiki/Compiling-PCjs)
+* [Adding machines to web pages](/jeffpar/pcjs.org/wiki/Adding-machines-to-pages)
 
 Topics covered in the repository itself include:
 
-* [PCjs Disk Images](https://github.com/jeffpar/pcjs.org/tree/master/tools/diskimage)
-* [PCjs File Images](https://github.com/jeffpar/pcjs.org/tree/master/tools/fileimage)
+* [PCjs disk images](https://github.com/jeffpar/pcjs.org/tree/master/tools/diskimage)
+* [PCjs file images](https://github.com/jeffpar/pcjs.org/tree/master/tools/fileimage)
+* [Running machines from the command-line with pc.js](https://github.com/jeffpar/pcjs.org/tree/master/tools/pc)
 
 with more to come.
 
