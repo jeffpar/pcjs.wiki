@@ -25,7 +25,7 @@ NOTE: The [old PCjs repository](https://github.com/jeffpar/pcjs.v1) also include
 
 ## Accessing Disk Images Locally
 
-On a Unix-based system (eg, macOS), run the following commands from the root of your PCjs repo to set up your local web server properly:
+On a Unix-based system (eg, macOS), run the following commands from the root of your PCjs repo to prepare your local web server:
 
     pushd ..
     git clone https://github.com/jeffpar/pcjs-diskettes.git
@@ -46,22 +46,40 @@ On a Unix-based system (eg, macOS), run the following commands from the root of 
     ln -s ../../pcjs-miscdisks miscdisks
     ln -s ../../pcjs-pcsigdisks pcsigdisks
 
-If you start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
+Alternatively (though not recommended), you could simply clone those repositories into a `disks` folder inside your PCjs repo:
+
+    mkdir disks
+    cd disks
+    git clone https://github.com/jeffpar/pcjs-diskettes.git diskettes
+    git clone https://github.com/jeffpar/pcjs-gamedisks.git gamedisks
+    git clone https://github.com/jeffpar/pcjs-miscdisks.git miscdisks
+    git clone https://github.com/jeffpar/pcjs-pcsigdisks.git pcsigdisks
+    mkdir cdroms
+    cd cdroms
+    git clone https://github.com/jeffpar/pcjs-cds001.git cds001
+    git clone https://github.com/jeffpar/pcjs-cds002.git cds002
+    git clone https://github.com/jeffpar/pcjs-cds005.git cds005
+
+Next, edit [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml) and change `localdisks` to `true`.
+
+Then start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
 
     bundle exec jekyll serve --host 0.0.0.0 --port 4000 --config _config.yml,_developer.yml
 
-then all the pages at `localhost:4000` should look for disk images in the local directories listed above; eg:
+All the pages at `localhost:4000` should now look for disk images in the local directories listed above; eg:
 
-    /disks/diskettes/
-    /disks/gamedisks/
-    /disks/miscdisks/
+    /disks/diskettes
+    /disks/gamedisks
+    /disks/miscdisks
+    /disks/pcsigdisks
     ...
 
-Otherwise, it will map those paths to the appropriate online repository; eg:
+If you don't use [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml) *or* you don't enable `localdisks`, PCjs will continue to map those paths to their corresponding online repository; eg:
 
-    https://diskettes.pcjs.org/
-    https://gamedisks.pcjs.org/
-    https://miscdisks.pcjs.org/
+    [https://diskettes.pcjs.org](https://diskettes.pcjs.org)
+    [https://gamedisks.pcjs.org](https://gamedisks.pcjs.org)
+    [https://miscdisks.pcjs.org](https://miscdisks.pcjs.org)
+    [https://pcsigdisks.pcjs.org](https://pcsigdisks.pcjs.org)
     ...
 
 ## Generating CD-ROM disc images for PCjs
