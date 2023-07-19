@@ -25,28 +25,7 @@ NOTE: The [old PCjs repository](https://github.com/jeffpar/pcjs.v1) also include
 
 ## Accessing Disk Images Locally
 
-On a Unix-based system (eg, macOS), run the following commands from the root of your PCjs repo to prepare your local web server:
-
-    pushd ..
-    git clone https://github.com/jeffpar/pcjs-diskettes.git
-    git clone https://github.com/jeffpar/pcjs-gamedisks.git
-    git clone https://github.com/jeffpar/pcjs-miscdisks.git
-    git clone https://github.com/jeffpar/pcjs-pcsigdisks.git
-    mkdir pcjs-cdroms
-    cd pcjs-cdroms
-    git clone https://github.com/jeffpar/pcjs-cds001.git cds001
-    git clone https://github.com/jeffpar/pcjs-cds002.git cds002
-    git clone https://github.com/jeffpar/pcjs-cds005.git cds005
-    popd
-    mkdir disks
-    cd disks
-    ln -s ../../pcjs-cdroms cdroms
-    ln -s ../../pcjs-diskettes diskettes
-    ln -s ../../pcjs-gamedisks gamedisks
-    ln -s ../../pcjs-miscdisks miscdisks
-    ln -s ../../pcjs-pcsigdisks pcsigdisks
-
-Alternatively (though not recommended), you could simply clone those repositories into a `disks` folder inside your PCjs repo:
+In the root of your PCjs repo, create a `/disks` folder and clone the pcjs disk repositories that you want to access locally:
 
     mkdir disks
     cd disks
