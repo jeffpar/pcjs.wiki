@@ -1,8 +1,8 @@
 NOTE: This discussion only applies to PCjs running on its own [web server](https://github.com/jeffpar/pcjs/wiki/Using-a-Local-Web-Server).  Adding PCjs machines to other web servers is a topic for another day.
 
-For this exercise, let's use the page for [Central Point PC Tools 1.03](/jeffpar/pcjs.org/blob/master/software/pcx86/util/other/pctools/1.03/index.md), which initially contained only a directory listing of the diskette.
+For this exercise, let's use the page for [Central Point PC Tools 1.03](/jeffpar/pcjs.org/blob/master/software/pcx86/util/other/pctools/1.03/README.md), which initially contained only a directory listing of the diskette.
 
-First, a bit of background: every page on the pcjs.org website is a Markdown file, usually named index.md, which contains some data at the top of the file called "Front Matter" that tells Jekyll -- the HTML page generator used by GitHub Pages -- some basic things about the page, like its title (`title`) and location (`permalink`) on the website.
+First, a bit of background: every page on the pcjs.org website is a Markdown file, usually named README.md (or index.md), which contains some data at the top of the file called "Front Matter" that tells Jekyll -- the HTML page generator used by GitHub Pages -- some basic things about the page, like its title (`title`) and location (`permalink`) on the website.
 
 The `Central Point PC Tools 1.03` page's Front Matter was originally very simple:
 
