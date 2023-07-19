@@ -76,10 +76,10 @@ All the pages at `localhost:4000` should now look for disk images in the local d
 
 If you don't use [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml) *or* you don't enable `localdisks`, PCjs will continue to map those paths to their corresponding online repository; eg:
 
-    [https://diskettes.pcjs.org](https://diskettes.pcjs.org)
-    [https://gamedisks.pcjs.org](https://gamedisks.pcjs.org)
-    [https://miscdisks.pcjs.org](https://miscdisks.pcjs.org)
-    [https://pcsigdisks.pcjs.org](https://pcsigdisks.pcjs.org)
+  - [https://diskettes.pcjs.org](https://diskettes.pcjs.org)
+  - [https://gamedisks.pcjs.org](https://gamedisks.pcjs.org)
+  - [https://miscdisks.pcjs.org](https://miscdisks.pcjs.org)
+  - [https://pcsigdisks.pcjs.org](https://pcsigdisks.pcjs.org)
     ...
 
 ## Generating CD-ROM disc images for PCjs
