@@ -9,6 +9,8 @@ Assuming you already [Node and NPM](https://nodejs.org/) installed, run:
 
 to get all the development dependencies, including Gulp 4.x.
 
+NOTE: The Closure Compiler also requires Java.  If you don't already have Java installed (check `java --version`), [OpenJDK](https://openjdk.org) is a good option.
+
 You'll probably also want to install the command-line interface to Gulp.  You can install that locally as well, but it's recommended you install it globally with *-g*; OS X users may also need to preface this command with `sudo`:
 
     npm install gulp-cli -g
