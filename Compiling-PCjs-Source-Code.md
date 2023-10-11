@@ -1,7 +1,9 @@
+If you're using a modern web browser, the PCjs source code can be loaded and run by your browser as-is.  However, for compatibility with older browsers, the JavaScript is also "compiled" to an older form (specifically, ES5, aka ECMAScript 2009).
+
 Unlike a typical project, where you have to *build* or *configure* or *make* something, PCjs is "ready to run". 
  That's because both the compiled and uncompiled versions of the PCjs emulation modules are checked into the project, making deployment to a web server easier.
 
-However, in order to build and test PCjs modifications locally, you'll want to use Google's [Closure Compiler](https://developers.google.com/closure/compiler/), and the easiest way to do that is with [Gulp](https://gulpjs.com/) and the Gulp tasks defined by [gulpfile.js](/jeffpar/pcjs.org/blob/mastergulpfile.js).
+However, in order to build and test PCjs modifications locally, you'll want to use Google's [Closure Compiler](https://developers.google.com/closure/compiler/), and the easiest way to do that is with [Gulp](https://gulpjs.com/) and the Gulp tasks defined by [gulpfile.js](/jeffpar/pcjs.org/blob/master/gulpfile.js).
 
 Assuming you already [Node and NPM](https://nodejs.org/) installed, run:
 
