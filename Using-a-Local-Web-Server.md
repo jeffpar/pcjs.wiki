@@ -39,7 +39,7 @@ In the root of your PCjs repo, create a `/disks` folder and clone the pcjs disk 
     git clone https://github.com/jeffpar/pcjs-cds002.git cds002
     git clone https://github.com/jeffpar/pcjs-cds005.git cds005
 
-Next, edit [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml) and change `localdisks` to `true`.
+Next, edit [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml), changing `localdisks` to `true` AND removing `/disks` from the *exclude* section.
 
 Then start the Jekyll web server with the addition of [_developer.yml](https://github.com/jeffpar/pcjs/blob/master/_developer.yml):
 
